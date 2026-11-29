@@ -28,7 +28,8 @@ An empirical quantitative research framework that merges **Differential Geometry
 The repository contains Jupyter notebooks for diagnostics and walk-forward backtests, core Python modules for the Bishop frame and ACI engines, and dependency specifications.
 
 ```bash
-git clone https://github.com
+git clone https://github.com/conformal-bishop-frame
+/NASDAQ_sp100_pit_portfolio_backtest (1).ipynb
 cd conformal-bishop-frame
 pip install -r requirements.txt
 ```
