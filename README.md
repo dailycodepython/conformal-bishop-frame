@@ -10,9 +10,6 @@ An empirical quantitative research framework that merges **Differential Geometry
 
 ## 2. Empirical Validation
 
-<img width="781" height="129" alt="image" src="https://github.com/user-attachments/assets/f35d52e7-53ce-4af5-bc41-d286c61a7b5b" />
-
-
 * **NASDAQ Composite (`^IXIC`, 2017–2026):** Achieved an empirical ACI coverage of `80.5%` against an 80% target across out-of-sample periods, adapting effectively during volatile regimes like the 2022 bear market.
 * 
  <img width="722" height="140" alt="image" src="https://github.com/user-attachments/assets/bc64aa5f-1536-4687-bfc7-a4f7aafb6339" />
